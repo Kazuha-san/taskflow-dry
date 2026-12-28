@@ -1,5 +1,5 @@
 {
-  "day": 22,
+  "day": 23,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -194,6 +194,15 @@
     {
       "day": 22,
       "title": "Task form component",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 23,
+      "title": "Item actions",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
