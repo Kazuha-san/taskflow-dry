@@ -1,5 +1,5 @@
 {
-  "day": 13,
+  "day": 14,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -113,6 +113,15 @@
     {
       "day": 13,
       "title": "List tasks in page",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 14,
+      "title": "Add tasks",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
