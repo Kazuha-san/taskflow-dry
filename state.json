@@ -1,10 +1,19 @@
 {
-  "day": 1,
+  "day": 2,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
       "day": 1,
       "title": "Project kickoff",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 2,
+      "title": "Repository setup",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
