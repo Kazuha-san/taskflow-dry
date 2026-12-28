@@ -4,3 +4,4 @@
 - Day 2: **Repository setup** (done) dry run, no AI call
 - Day 3: **API design** (done) dry run, no AI call
 - Day 4: **Backend skeleton** (done) dry run, no AI call
+- Day 5: **Database layer** (done) dry run, no AI call

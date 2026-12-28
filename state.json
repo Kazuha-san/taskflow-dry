@@ -1,5 +1,5 @@
 {
-  "day": 4,
+  "day": 5,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -32,6 +32,15 @@
     {
       "day": 4,
       "title": "Backend skeleton",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 5,
+      "title": "Database layer",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
