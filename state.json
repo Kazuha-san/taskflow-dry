@@ -1,5 +1,5 @@
 {
-  "day": 16,
+  "day": 17,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -140,6 +140,15 @@
     {
       "day": 16,
       "title": "Filtering UI",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 17,
+      "title": "Frontend polish",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
