@@ -21,3 +21,4 @@
 - Day 19: **API client** (done) dry run, no AI call
 - Day 20: **Theme in React** (done) dry run, no AI call
 - Day 21: **Task list component** (done) dry run, no AI call
+- Day 22: **Task form component** (done) dry run, no AI call
