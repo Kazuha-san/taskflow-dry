@@ -1,5 +1,5 @@
 {
-  "day": 28,
+  "day": 29,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -248,6 +248,15 @@
     {
       "day": 28,
       "title": "Bug review",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 29,
+      "title": "Run guide",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",

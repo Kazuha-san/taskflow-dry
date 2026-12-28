@@ -28,3 +28,4 @@
 - Day 26: **Loading and errors** (done) dry run, no AI call
 - Day 27: **Animations** (done) dry run, no AI call
 - Day 28: **Bug review** (done) dry run, no AI call
+- Day 29: **Run guide** (done) dry run, no AI call
