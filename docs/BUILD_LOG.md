@@ -14,3 +14,4 @@
 - Day 12: **Base styling** (done) dry run, no AI call
 - Day 13: **List tasks in page** (done) dry run, no AI call
 - Day 14: **Add tasks** (done) dry run, no AI call
+- Day 15: **Complete and delete** (done) dry run, no AI call
