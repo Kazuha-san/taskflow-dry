@@ -1,5 +1,5 @@
 {
-  "day": 19,
+  "day": 20,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -167,6 +167,15 @@
     {
       "day": 19,
       "title": "API client",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 20,
+      "title": "Theme in React",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
