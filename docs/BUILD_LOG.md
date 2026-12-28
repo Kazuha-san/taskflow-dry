@@ -15,3 +15,4 @@
 - Day 13: **List tasks in page** (done) dry run, no AI call
 - Day 14: **Add tasks** (done) dry run, no AI call
 - Day 15: **Complete and delete** (done) dry run, no AI call
+- Day 16: **Filtering UI** (done) dry run, no AI call
