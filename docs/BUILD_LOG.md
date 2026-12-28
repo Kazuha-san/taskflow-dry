@@ -3,3 +3,4 @@
 - Day 1: **Project kickoff** (done) dry run, no AI call
 - Day 2: **Repository setup** (done) dry run, no AI call
 - Day 3: **API design** (done) dry run, no AI call
+- Day 4: **Backend skeleton** (done) dry run, no AI call

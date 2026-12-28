@@ -1,5 +1,5 @@
 {
-  "day": 3,
+  "day": 4,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -23,6 +23,15 @@
     {
       "day": 3,
       "title": "API design",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 4,
+      "title": "Backend skeleton",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
