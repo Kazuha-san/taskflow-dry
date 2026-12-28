@@ -1,5 +1,5 @@
 {
-  "day": 6,
+  "day": 7,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -50,6 +50,15 @@
     {
       "day": 6,
       "title": "Data models",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 7,
+      "title": "Create and list",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",

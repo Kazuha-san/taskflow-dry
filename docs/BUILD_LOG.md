@@ -6,3 +6,4 @@
 - Day 4: **Backend skeleton** (done) dry run, no AI call
 - Day 5: **Database layer** (done) dry run, no AI call
 - Day 6: **Data models** (done) dry run, no AI call
+- Day 7: **Create and list** (done) dry run, no AI call
