@@ -1,5 +1,5 @@
 {
-  "day": 20,
+  "day": 21,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -176,6 +176,15 @@
     {
       "day": 20,
       "title": "Theme in React",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 21,
+      "title": "Task list component",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
