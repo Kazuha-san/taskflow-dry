@@ -1,5 +1,5 @@
 {
-  "day": 9,
+  "day": 10,
   "startedAt": "2026-12-28T17:01:45.706Z",
   "log": [
     {
@@ -77,6 +77,15 @@
     {
       "day": 9,
       "title": "Validation",
+      "note": "dry run, no AI call",
+      "status": "done",
+      "model": "dry-run",
+      "fixed": false,
+      "tokens": 0
+    },
+    {
+      "day": 10,
+      "title": "Filters and stats",
       "note": "dry run, no AI call",
       "status": "done",
       "model": "dry-run",
