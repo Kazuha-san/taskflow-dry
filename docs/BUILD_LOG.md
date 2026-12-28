@@ -17,3 +17,4 @@
 - Day 15: **Complete and delete** (done) dry run, no AI call
 - Day 16: **Filtering UI** (done) dry run, no AI call
 - Day 17: **Frontend polish** (done) dry run, no AI call
+- Day 18: **React setup** (done) dry run, no AI call
