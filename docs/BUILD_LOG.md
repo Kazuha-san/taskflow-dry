@@ -7,3 +7,4 @@
 - Day 5: **Database layer** (done) dry run, no AI call
 - Day 6: **Data models** (done) dry run, no AI call
 - Day 7: **Create and list** (done) dry run, no AI call
+- Day 8: **Read, update, delete** (done) dry run, no AI call
